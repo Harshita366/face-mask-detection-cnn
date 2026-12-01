@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "Custom CNN (Keras)",
+    "params": 45730,
+    "size_kb": 692.4,
+    "avg_inference_ms": 56.666,
+    "fps": 17.6
+  },
+  {
+    "tag": "Custom CNN (TFLite quantized)",
+    "params": null,
+    "size_kb": 71.2,
+    "avg_inference_ms": 0.529,
+    "fps": 1890.6
+  },
+  {
+    "tag": "MobileNetV2 baseline (Keras; historical pre-retraining benchmark)",
+    "params": 2340098,
+    "size_kb": 10370.2,
+    "avg_inference_ms": 85.606,
+    "fps": 11.7
+  }
+]

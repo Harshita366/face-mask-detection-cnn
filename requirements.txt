@@ -1,0 +1,18 @@
+tensorflow==2.21.0
+opencv-python==4.12.0.88
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+pandas==3.0.2
+numpy==2.2.6
+streamlit==1.60.0
+flask==3.1.3
+tensorboard==2.21.0
+pytest==9.1.1
+Pillow
+
+# NOTE: this file was generated/pinned in a headless sandbox using
+# opencv-python-headless (no GUI support, needed only for automated testing
+# without a display). For actually running inference/webcam_detector.py
+# (which opens a live cv2.imshow window), install the standard
+# `opencv-python` package as listed above, not the headless variant.

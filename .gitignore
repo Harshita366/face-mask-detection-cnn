@@ -33,3 +33,5 @@ Thumbs.db
 *.zip
 
 # Trained models are intentionally included for inference.
+
+*_backup.keras

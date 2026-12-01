@@ -1,0 +1,17 @@
+=== CLASS DISTRIBUTION (raw) ===
+  with_mask: 690 images
+  without_mask: 686 images
+  TOTAL raw: 1376
+
+=== CLASS DISTRIBUTION (after removing pre-baked 'augmented_image_*' files) ===
+  with_mask: 412 clean images (278 pre-augmented duplicates removed)
+  without_mask: 408 clean images (278 pre-augmented duplicates removed)
+  TOTAL clean: 820
+  Class imbalance ratio: 1.01 (close to 1.0 = balanced)
+
+=== EXACT DUPLICATE FILES (byte-identical) ===
+  Found 0 duplicate groups among clean images
+
+=== IMAGE DIMENSIONS (clean set) ===
+  with_mask: width min/mean/max = 110/351/3456 | height min/mean/max = 141/425/4608
+  without_mask: width min/mean/max = 110/315/960 | height min/mean/max = 141/385/960
