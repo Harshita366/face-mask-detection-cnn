@@ -8,6 +8,8 @@ Two modes:
 Run: streamlit run app/streamlit_app.py
 """
 import sys, os
+import base64
+import io
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np
@@ -58,6 +60,23 @@ def process_image(image_pil, model, face_cascade):
     return annotated_rgb, results
 
 
+def show_result_image(image, caption):
+    """Render an inline JPEG to avoid broken cloud media URLs."""
+    if not isinstance(image, Image.Image):
+        image = Image.fromarray(image)
+    image = image.convert("RGB")
+    image.thumbnail((1200, 1200))
+    buffer = io.BytesIO()
+    image.save(buffer, format="JPEG", quality=88)
+    encoded = base64.b64encode(buffer.getvalue()).decode("ascii")
+    st.markdown(
+        f'<img src="data:image/jpeg;base64,{encoded}" alt="{caption}" '
+        'style="width:100%;height:auto;border-radius:8px;display:block;">',
+        unsafe_allow_html=True,
+    )
+    st.caption(caption)
+
+
 def main():
     st.set_page_config(page_title="Face Mask Detector", page_icon="😷", layout="centered")
     st.title("😷 Lightweight CNN Face Mask Detector")
@@ -81,9 +100,9 @@ def main():
 
         col1, col2 = st.columns(2)
         with col1:
-            st.image(image, caption="Original", width="stretch")
+            show_result_image(image, "Original")
         with col2:
-            st.image(annotated, caption="Detected & Classified", width="stretch")
+            show_result_image(annotated, "Detected & Classified")
 
         if not results:
             st.warning("No face detected. Try a clearer, front-facing photo.")
