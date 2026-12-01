@@ -1,5 +1,9 @@
 # Lightweight CNN-Based Face Mask Detection
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://ai-face-mask-detector.streamlit.app/)
+
+**[Launch the live Face Mask Detection app](https://ai-face-mask-detector.streamlit.app/)** — upload a photo or capture a camera snapshot directly in your browser. The cloud app uses the Custom CNN; continuous webcam detection is available locally.
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 
 A computer vision project that detects faces and classifies them as **With Mask** or **Without Mask** using a lightweight convolutional neural network (CNN). It supports real-time webcam inference on a local computer, photo uploads and camera snapshots through a Streamlit interface, and an experimental Flask REST API.
