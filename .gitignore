@@ -1,0 +1,35 @@
+# Local environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Private data and credentials
+/data/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local-only results and preparation
+results/tensorboard_logs/
+results/eda_sample_grid.png
+results/gradcam_gallery.png
+results/misclassified_*.png
+results/webcam_pipeline_test_output.jpg
+RESUME_AND_INTERVIEW_PREP.md
+/docs/
+*_backup.py
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.zip
+
+# Trained models are intentionally included for inference.
